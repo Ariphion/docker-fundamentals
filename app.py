@@ -1,0 +1,1 @@
+print("Hello from my custom Docker Python container!")
